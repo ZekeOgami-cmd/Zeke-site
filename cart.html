@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - Zeke Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Noto+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/theme-celestial.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" href="https://thumbs.dreamstime.com/b/golden-eye-vector-6066569.jpg">
+</head>
+<body>
+    <header>
+        <!-- Duplicado -->
+        <div class="container">
+            <img src="https://i.etsystatic.com/29035216/r/il/ae113b/3066615291/il_fullxfull.3066615291_12qp.jpg" alt="Logo Zeke" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Sobre</a></li>
+                    <li><a href="products.html">Produtos</a></li>
+                    <li><a href="cart.html">Carrinho <img src="https://i.fbcd.co/products/resized/resized-750-500/l005e-9-e10-mainpreview-bcbdef4e6a40cb2f38db66a0cd9240d06f9ed8765408d7ceb905fef6368e2427.jpg" alt="Carrinho" class="icon"></a></li>
+                    <li><a href="contact.html">Contato</a></li>
+                </ul>
+                <div class="icons">
+                    <img src="https://i.fbcd.co/products/resized/resized-750-500/l004e-17-e03-mainpreview-f3bd24648e8b9810ebe94edb299771121e9257ed8614ba2cb20671fe44970129.jpg" alt="Busca" class="icon">
+                    <img src="https://www.clipartmax.com/png/middle/307-3074013_like-heart-outline-symbol-free-icon-simbolo-corazon-png.png" alt="Favoritos" class="icon">
+                    <img src="https://www.clipartmax.com/png/middle/296-2969961_no-image-user-profile-icon.png" alt="Perfil" class="icon">
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="cart">
+            <h1>Seu Carrinho ✦</h1>
+            <div id="cart-items"></div>
+            <p id="total">Total: R$ 0.00</p>
+            <button class="btn">Finalizar Compra</button> <!-- Não funcional, apenas placeholder -->
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Zeke Store. Todos os direitos reservados.</p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', loadCart);
+    </script>
+</body>
+</html>

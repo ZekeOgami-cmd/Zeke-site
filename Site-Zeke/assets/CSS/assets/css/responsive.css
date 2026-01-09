@@ -1,0 +1,14 @@
+/* Mobile-first */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    .banner {
+        padding: 50px 0;
+    }
+
+    .product-card {
+        margin: 10px;
+    }
+}
